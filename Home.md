@@ -1,4 +1,4 @@
-#Wiki Page ~ Nurse Task Management, Group 10!#
+# Nurse Task Management, Group 10!#
 
 Our project is based on Nurse Task Management.
 For this project, we hope to obtain a number of objectives such as;
