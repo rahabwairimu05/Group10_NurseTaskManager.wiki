@@ -1,0 +1,1 @@
+Assign task functional requirement assigns a nurse  a task to work on. The assignTask takes the task details as well as the details of the nurse who will be assigned the task. The fields include, nurse id, nurse name, task id, task name, task description, start date and end data. The fields gives detailed information for the functional requirement.
