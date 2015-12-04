@@ -1,0 +1,3 @@
+The delete nurse function basically deals with the functionality that allows a new or existing nurse to be able to delete an old nurse who is either dead or has left his field of position. This is done by the administrator and NOT the nurse to promote integrity.
+
+The main method in this function is the deleteNurse() method which queries the administrator database and then shows them in a portrait form to view all available administrators in the database. after this is done, the admin can decide to delete the information of an old or fellow nurse.
