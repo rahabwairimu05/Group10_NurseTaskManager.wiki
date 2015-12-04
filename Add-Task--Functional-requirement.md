@@ -10,7 +10,7 @@ The script.js  contains a method addTask() which takes the input on the form onc
 
 AjaxAddTask.php receives the inputs fields from the script.js. it also uses a switch command to execute the listed methods.
 
-The Task.php file extends the adb class which connects to the database. it contains one method addTask($id,$name,$desc,$sdate,$edate) and passes the parameters to an sql query which inserts to the database
+The Task.php file extends the adb class which connects to the database. for this file too, it contains one method addTask($id,$name,$desc,$sdate,$edate) and passes the parameters to an sql query which inserts to the database
 
 
 
