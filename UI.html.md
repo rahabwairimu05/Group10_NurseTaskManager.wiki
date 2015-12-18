@@ -1,0 +1,1 @@
+The UI.html serves as the main template for which all the other functionalities will sit. The main interface relies heavily on javaScript to run.
